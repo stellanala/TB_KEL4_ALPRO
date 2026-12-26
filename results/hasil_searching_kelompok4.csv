@@ -1,0 +1,33 @@
+Algoritma,Ukuran,PosisiTarget,RataRataWaktuNs,Perbandingan
+Linear Search,100,Awal,840.00,1
+Interpolation Search,100,Awal,2060.00,1
+Linear Search,100,Tengah,3620.00,51
+Interpolation Search,100,Tengah,1900.00,5
+Linear Search,100,Akhir,5960.00,100
+Interpolation Search,100,Akhir,900.00,1
+Linear Search,100,Tidak ditemukan,16720.00,100
+Interpolation Search,100,Tidak ditemukan,320.00,0
+Linear Search,1000,Awal,420.00,1
+Interpolation Search,1000,Awal,940.00,1
+Linear Search,1000,Tengah,27800.00,501
+Interpolation Search,1000,Tengah,1900.00,5
+Linear Search,1000,Akhir,71820.00,1000
+Interpolation Search,1000,Akhir,1780.00,1
+Linear Search,1000,Tidak ditemukan,69080.00,1000
+Interpolation Search,1000,Tidak ditemukan,260.00,0
+Linear Search,5000,Awal,680.00,1
+Interpolation Search,5000,Awal,720.00,1
+Linear Search,5000,Tengah,164520.00,2501
+Interpolation Search,5000,Tengah,1100.00,3
+Linear Search,5000,Akhir,1681200.00,5000
+Interpolation Search,5000,Akhir,780.00,1
+Linear Search,5000,Tidak ditemukan,386500.00,5000
+Interpolation Search,5000,Tidak ditemukan,240.00,0
+Linear Search,10000,Awal,120.00,1
+Interpolation Search,10000,Awal,940.00,1
+Linear Search,10000,Tengah,40100.00,5001
+Interpolation Search,10000,Tengah,1840.00,5
+Linear Search,10000,Akhir,808740.00,10000
+Interpolation Search,10000,Akhir,940.00,1
+Linear Search,10000,Tidak ditemukan,64320.00,10000
+Interpolation Search,10000,Tidak ditemukan,280.00,0

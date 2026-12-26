@@ -1,0 +1,25 @@
+Algoritma,Ukuran,Kondisi,RataRataWaktuNs,Perbandingan
+Bubble Sort,100,Random,700040.00,4940
+Quick Sort,100,Random,145440.00,611
+Bubble Sort,100,Ascending,13140.00,99
+Quick Sort,100,Ascending,102560.00,480
+Bubble Sort,100,Descending,7113160.00,4950
+Quick Sort,100,Descending,404700.00,514
+Bubble Sort,1000,Random,10310340.00,499310
+Quick Sort,1000,Random,231660.00,11421
+Bubble Sort,1000,Ascending,2480.00,999
+Quick Sort,1000,Ascending,48420.00,7987
+Bubble Sort,1000,Descending,4970100.00,499500
+Quick Sort,1000,Descending,1932420.00,8406
+Bubble Sort,5000,Random,106687520.00,12495904
+Quick Sort,5000,Random,923480.00,73811
+Bubble Sort,5000,Ascending,6820.00,4999
+Quick Sort,5000,Ascending,478820.00,51822
+Bubble Sort,5000,Descending,87147300.00,12497500
+Quick Sort,5000,Descending,295500.00,53683
+Bubble Sort,10000,Random,247143780.00,49991430
+Quick Sort,10000,Random,2250440.00,171775
+Bubble Sort,10000,Ascending,32120.00,9999
+Quick Sort,10000,Ascending,360120.00,113631
+Bubble Sort,10000,Descending,182048240.00,49995000
+Quick Sort,10000,Descending,549800.00,117530
